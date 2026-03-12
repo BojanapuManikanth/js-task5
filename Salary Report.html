@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salary Report Generator</title>
+</head>
+<body>
+    <script>
+        // Salary Report Generator
+
+        //Concepts: reduce()
+
+        let salaries = [10000, 20000, 30000, 40000]
+
+        //Find total salary paid by company.
+        let total = salaries.reduce((acc, c, i, t) => {
+            return acc + c
+        }, 0);
+        console.log(total);
+
+        //Find average salary.
+        let avg = total / salaries.length;
+        console.log(avg);
+
+
+    </script>
+</body>
+</html>

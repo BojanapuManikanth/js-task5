@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Platform Data Processor</title>
+</head>
+<body>
+    <script>
+        // Concepts: forEach(), map()
+
+        let games = ["cricket", "football", "hockey", "tennis"]
+    
+        // Print all games using forEach().
+        games.forEach(games => console.log(games));    //forEach
+    
+        // Create a new array like:
+        // ["Game : cricket", "Game : football", "Game : hockey", "Game : tennis"]
+        let Game = games.map(games => "Game : " + games);
+        console.log(Game);                           //map
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Salary Analysis System</title>
+</head>
+<body>
+    <script>
+        let employees = [
+            { name: "Ravi", salary: 25000 },
+            { name: "Meena", salary: 60000 },
+            { name: "Arun", salary: 45000 },
+            { name: "Priya", salary: 80000 },
+            { name: "John", salary: 30000 }
+        ]
+            
+       //Get employees whose salary is greater than 40000.
+        let highSalaryEmployees = employees.filter(employees => employees.salary > 40000);
+        console.log(highSalaryEmployees);               //filter 
+        
+    
+       //Find the first employee whose salary is above 70000.
+        let firstHighSalaryEmployee = employees.find(employees => employees.salary > 70000);
+        console.log(firstHighSalaryEmployee);           //find
+    
+       //Calculate the total salary of all employees.
+        let totalSalary = employees.reduce((sum, employees) => sum + employees.salary, 0);
+        console.log(totalSalary);                       //reduce
+    
+       //Check if any employee salary is below 20000.
+        let LowSalaryEmployee = employees.some(employees => employees.salary < 20000);
+        console.log(LowSalaryEmployee);                 //some
+    
+       //Check if all employees salary are above 20000.
+        let allHaveHighSalary = employees.every(employees => employees.salary > 20000);
+        console.log(allHaveHighSalary);                 //every
+        
+
+    </script>
+</body>
+</html>

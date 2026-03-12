@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Product Search</title>
+</head>
+<body>
+    <script>
+        let products = ["laptop", "mobile", "tablet", "smartwatch", "mobile"]
+    
+       //Check if "tablet" exists in the product list.
+        let Tablet = products.includes("tablet");    //includes
+        console.log(Tablet);
+    
+       //Find the first index of "mobile".
+        let firstMobileIndex = products.indexOf("mobile");   //indexOf
+        console.log(firstMobileIndex);
+    
+       //Find the last index of "mobile".
+        let lastMobileIndex = products.lastIndexOf("mobile");    //
+        console.log(lastMobileIndex);
+    
+       //Check if "camera" exists.
+        let Camera = products.includes("camera");       //includes
+        console.log(Camera);
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website username formatter</title>
+</head>
+<body>
+    <script>
+        //Concepts: trim(), toUpperCase(), toLowerCase(), slice()
+        let username = "   Manikanth   "
+        console.log(username);
+        
+        // Remove extra spaces.
+        username = username.trim();          //trim
+        console.log(username);
+    
+        // Convert the username to uppercase.
+        username = username.toUpperCase();    //toUpperCase
+        console.log(username);
+    
+        // Convert the username to lowercase.
+        username = username.toLowerCase();    //toLowerCase
+        console.log(username);
+        
+        // Extract only first 6 characters of the username.
+        let Username = username.slice(0, 6);    //slice
+        console.log(Username);
+
+    </script>
+</body>
+</html>
